@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="intersection_4_3_2_2_2.net.xml"/>
+        <route-files value="type2.rou.xml, rou2.rou.xml"/>
+        <additional-files value="taz.xml"/>
+
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="7200"/>
+        <step-length value="1"/>
+    </time>
+
+    <report>
+        <no-warnings value="True"/>
+    </report>
+
+    <processing>
+        <lanechange.overtake-right value="true"/>
+        <collision.mingap-factor value="0"/>
+        <collision.stoptime value="10"/>
+        <collision.action value="warn"/>
+    </processing>
+
+    <gui_only>
+        <start value="true"/>
+    </gui_only>
+
+	
+</configuration>

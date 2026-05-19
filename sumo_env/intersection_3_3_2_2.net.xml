@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-03-18 11:17:00 by Eclipse SUMO netedit Version 1.18.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="D:\githubcode\DR_Meta\sumo_env\intersection_3_3_2_2.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="D:\githubcode\DR_Meta\sumo_env\intersection_3_3_2_2.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="0"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.50"/>
+        <rectangular-lane-cut value="0"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="0"/>
+    </pedestrian>
+
+</configuration>
+-->
+
+<net version="1.16" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-200.00,-200.00,200.00,0.00" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":intersection_0_0" function="internal">
+        <lane id=":intersection_0_0_0" index="0" speed="13.89" length="21.01" shape="10.40,4.80 4.41,5.30 0.20,6.40 -4.12,7.50 -10.40,8.00"/>
+        <lane id=":intersection_0_0_1" index="1" speed="13.89" length="21.01" shape="10.40,4.80 -10.40,4.80"/>
+        <lane id=":intersection_0_0_2" index="2" speed="13.89" length="21.01" shape="10.40,4.80 4.41,4.30 0.20,3.20 -4.12,2.10 -10.40,1.60"/>
+    </edge>
+    <edge id=":intersection_0_3" function="internal">
+        <lane id=":intersection_0_3_0" index="0" speed="10.36" length="24.51" shape="10.40,1.60 3.75,0.65 -1.00,-2.20 -3.85,-6.95 -4.80,-13.60"/>
+        <lane id=":intersection_0_3_1" index="1" speed="9.84" length="21.99" shape="10.40,1.60 5.15,0.65 1.40,-2.20 -0.85,-6.95 -1.60,-13.60"/>
+    </edge>
+    <edge id=":intersection_0_5" function="internal">
+        <lane id=":intersection_0_5_0" index="0" speed="7.33" length="11.73" shape="4.80,-13.60 5.15,-9.75 6.20,-7.00 7.95,-5.35 10.40,-4.80"/>
+        <lane id=":intersection_0_5_1" index="1" speed="8.10" length="14.57" shape="4.80,-13.60 5.15,-8.35 6.20,-4.60 7.95,-2.35 10.40,-1.60"/>
+    </edge>
+    <edge id=":intersection_0_7" function="internal">
+        <lane id=":intersection_0_7_0" index="0" speed="10.96" length="27.54" shape="1.60,-13.60 0.85,-4.15 -1.40,2.60 -5.15,6.65 -10.40,8.00"/>
+        <lane id=":intersection_0_7_1" index="1" speed="10.41" length="24.73" shape="1.60,-13.60 0.85,-5.55 -1.40,0.20 -5.15,3.65 -10.40,4.80"/>
+        <lane id=":intersection_0_7_2" index="2" speed="9.84" length="21.99" shape="1.60,-13.60 0.85,-6.95 -1.40,-2.20 -5.15,0.65 -10.40,1.60"/>
+    </edge>
+    <edge id=":intersection_0_10" function="internal">
+        <lane id=":intersection_0_10_0" index="0" speed="6.51" length="9.03" shape="-10.40,-8.00 -7.95,-8.35 -6.20,-9.40 -5.15,-11.15 -4.80,-13.60"/>
+        <lane id=":intersection_0_10_1" index="1" speed="7.33" length="11.73" shape="-10.40,-8.00 -6.55,-8.35 -3.80,-9.40 -2.15,-11.15 -1.60,-13.60"/>
+    </edge>
+    <edge id=":intersection_0_12" function="internal">
+        <lane id=":intersection_0_12_0" index="0" speed="13.89" length="20.96" shape="-10.40,-4.80 10.40,-4.80"/>
+        <lane id=":intersection_0_12_1" index="1" speed="13.89" length="20.96" shape="-10.40,-4.80 -4.12,-4.30 0.20,-3.20 4.41,-2.10 10.40,-1.60"/>
+        <lane id=":intersection_0_12_2" index="2" speed="13.89" length="20.96" shape="-10.40,-1.60 -4.12,-2.10 0.20,-3.20 4.41,-4.30 10.40,-4.80"/>
+        <lane id=":intersection_0_12_3" index="3" speed="13.89" length="20.96" shape="-10.40,-1.60 10.40,-1.60"/>
+    </edge>
+
+    <edge id="road_0_1" from="intersection_0" to="intersection_1" priority="-1">
+        <lane id="road_0_1_0" index="0" speed="13.89" length="189.60" shape="-10.40,8.00 -200.00,8.00"/>
+        <lane id="road_0_1_1" index="1" speed="13.89" length="189.60" shape="-10.40,4.80 -200.00,4.80"/>
+        <lane id="road_0_1_2" index="2" speed="13.89" length="189.60" shape="-10.40,1.60 -200.00,1.60"/>
+    </edge>
+    <edge id="road_0_3" from="intersection_0" to="intersection_3" priority="-1">
+        <lane id="road_0_3_0" index="0" speed="13.89" length="189.60" shape="10.40,-4.80 200.00,-4.80"/>
+        <lane id="road_0_3_1" index="1" speed="13.89" length="189.60" shape="10.40,-1.60 200.00,-1.60"/>
+    </edge>
+    <edge id="road_0_4" from="intersection_0" to="intersection_4" priority="-1">
+        <lane id="road_0_4_0" index="0" speed="13.89" length="186.40" shape="-4.80,-13.60 -4.80,-200.00"/>
+        <lane id="road_0_4_1" index="1" speed="13.89" length="186.40" shape="-1.60,-13.60 -1.60,-200.00"/>
+    </edge>
+    <edge id="road_1_0" from="intersection_1" to="intersection_0" priority="-1">
+        <lane id="road_1_0_0" index="0" speed="13.89" length="189.60" shape="-200.00,-8.00 -10.40,-8.00"/>
+        <lane id="road_1_0_1" index="1" speed="13.89" length="189.60" shape="-200.00,-4.80 -10.40,-4.80"/>
+        <lane id="road_1_0_2" index="2" speed="13.89" length="189.60" shape="-200.00,-1.60 -10.40,-1.60"/>
+    </edge>
+    <edge id="road_3_0" from="intersection_3" to="intersection_0" priority="-1">
+        <lane id="road_3_0_0" index="0" speed="13.89" length="189.60" shape="200.00,4.80 10.40,4.80"/>
+        <lane id="road_3_0_1" index="1" speed="13.89" length="189.60" shape="200.00,1.60 10.40,1.60"/>
+    </edge>
+    <edge id="road_4_0" from="intersection_4" to="intersection_0" priority="-1">
+        <lane id="road_4_0_0" index="0" speed="13.89" length="186.40" shape="4.80,-200.00 4.80,-13.60"/>
+        <lane id="road_4_0_1" index="1" speed="13.89" length="186.40" shape="1.60,-200.00 1.60,-13.60"/>
+    </edge>
+
+    <tlLogic id="intersection_0" type="static" programID="0" offset="0">
+        <phase duration="25" state="rrrrrGGGGGGGrrrr"/>
+        <phase duration="3"  state="rrrrrGGyyyGGrrrr"/>
+        <phase duration="2"  state="rrrrrGGrrrGGrrrr"/>
+        <phase duration="25" state="GGGrrGGrrrGGGGGG"/>
+        <phase duration="3"  state="yyyrrGGrrrGGyyyy"/>
+        <phase duration="2"  state="rrrrrGGrrrGGrrrr"/>
+        <phase duration="25" state="GGGGGGGrrrGGrrrr"/>
+        <phase duration="3"  state="yyyyyGGrrrGGrrrr"/>
+        <phase duration="2"  state="rrrrrGGrrrGGrrrr"/>
+    </tlLogic>
+
+    <junction id="intersection_0" type="traffic_light" x="0.00" y="0.00" incLanes="road_3_0_0 road_3_0_1 road_4_0_0 road_4_0_1 road_1_0_0 road_1_0_1 road_1_0_2" intLanes=":intersection_0_0_0 :intersection_0_0_1 :intersection_0_0_2 :intersection_0_3_0 :intersection_0_3_1 :intersection_0_5_0 :intersection_0_5_1 :intersection_0_7_0 :intersection_0_7_1 :intersection_0_7_2 :intersection_0_10_0 :intersection_0_10_1 :intersection_0_12_0 :intersection_0_12_1 :intersection_0_12_2 :intersection_0_12_3" shape="10.40,6.40 10.40,-6.40 8.18,-7.20 7.40,-8.20 6.84,-9.60 6.51,-11.40 6.40,-13.60 -6.40,-13.60 -6.84,-11.38 -7.40,-10.60 -8.18,-10.04 -9.18,-9.71 -10.40,-9.60 -10.40,9.60 -5.94,9.36 -2.67,8.77 2.67,7.23 5.94,6.64">
+        <request index="0"  response="0000000000000000" foes="0000001110000000" cont="0"/>
+        <request index="1"  response="0000000000000000" foes="0000001110000000" cont="0"/>
+        <request index="2"  response="0000000000000000" foes="0000001110000000" cont="0"/>
+        <request index="3"  response="1111110000000000" foes="1111111110000000" cont="0"/>
+        <request index="4"  response="1111110000000000" foes="1111111110000000" cont="0"/>
+        <request index="5"  response="1111000000000000" foes="1111000000000000" cont="0"/>
+        <request index="6"  response="1111000000000000" foes="1111000000000000" cont="0"/>
+        <request index="7"  response="1111000000011111" foes="1111000000011111" cont="0"/>
+        <request index="8"  response="1111000000011111" foes="1111000000011111" cont="0"/>
+        <request index="9"  response="1111000000011111" foes="1111000000011111" cont="0"/>
+        <request index="10" response="0000000000000000" foes="0000000000011000" cont="0"/>
+        <request index="11" response="0000000000000000" foes="0000000000011000" cont="0"/>
+        <request index="12" response="0100000000000000" foes="0100001111111000" cont="0"/>
+        <request index="13" response="1000000000000000" foes="1000001111111000" cont="0"/>
+        <request index="14" response="0000000000000000" foes="0001001111111000" cont="0"/>
+        <request index="15" response="0000000000000000" foes="0010001111111000" cont="0"/>
+    </junction>
+    <junction id="intersection_1" type="dead_end" x="-200.00" y="0.00" incLanes="road_0_1_0 road_0_1_1 road_0_1_2" intLanes="" shape="-200.00,0.00 -200.00,9.60 -200.00,0.00"/>
+    <junction id="intersection_3" type="dead_end" x="200.00" y="0.00" incLanes="road_0_3_0 road_0_3_1" intLanes="" shape="200.00,0.00 200.00,-6.40 200.00,0.00"/>
+    <junction id="intersection_4" type="dead_end" x="0.00" y="-200.00" incLanes="road_0_4_0 road_0_4_1" intLanes="" shape="0.00,-200.00 -6.40,-200.00 0.00,-200.00"/>
+
+    <connection from="road_1_0" to="road_0_4" fromLane="0" toLane="0" via=":intersection_0_10_0" tl="intersection_0" linkIndex="10" dir="r" state="O"/>
+    <connection from="road_1_0" to="road_0_4" fromLane="0" toLane="1" via=":intersection_0_10_1" tl="intersection_0" linkIndex="11" dir="r" state="O"/>
+    <connection from="road_1_0" to="road_0_3" fromLane="1" toLane="0" via=":intersection_0_12_0" tl="intersection_0" linkIndex="12" dir="s" state="o"/>
+    <connection from="road_1_0" to="road_0_3" fromLane="1" toLane="1" via=":intersection_0_12_1" tl="intersection_0" linkIndex="13" dir="s" state="o"/>
+    <connection from="road_1_0" to="road_0_3" fromLane="2" toLane="0" via=":intersection_0_12_2" tl="intersection_0" linkIndex="14" dir="s" state="O"/>
+    <connection from="road_1_0" to="road_0_3" fromLane="2" toLane="1" via=":intersection_0_12_3" tl="intersection_0" linkIndex="15" dir="s" state="O"/>
+    <connection from="road_3_0" to="road_0_1" fromLane="0" toLane="0" via=":intersection_0_0_0" tl="intersection_0" linkIndex="0" dir="s" state="O"/>
+    <connection from="road_3_0" to="road_0_1" fromLane="0" toLane="1" via=":intersection_0_0_1" tl="intersection_0" linkIndex="1" dir="s" state="O"/>
+    <connection from="road_3_0" to="road_0_1" fromLane="0" toLane="2" via=":intersection_0_0_2" tl="intersection_0" linkIndex="2" dir="s" state="O"/>
+    <connection from="road_3_0" to="road_0_4" fromLane="1" toLane="0" via=":intersection_0_3_0" tl="intersection_0" linkIndex="3" dir="l" state="o"/>
+    <connection from="road_3_0" to="road_0_4" fromLane="1" toLane="1" via=":intersection_0_3_1" tl="intersection_0" linkIndex="4" dir="l" state="o"/>
+    <connection from="road_4_0" to="road_0_3" fromLane="0" toLane="0" via=":intersection_0_5_0" tl="intersection_0" linkIndex="5" dir="r" state="o"/>
+    <connection from="road_4_0" to="road_0_3" fromLane="0" toLane="1" via=":intersection_0_5_1" tl="intersection_0" linkIndex="6" dir="r" state="o"/>
+    <connection from="road_4_0" to="road_0_1" fromLane="1" toLane="0" via=":intersection_0_7_0" tl="intersection_0" linkIndex="7" dir="l" state="o"/>
+    <connection from="road_4_0" to="road_0_1" fromLane="1" toLane="1" via=":intersection_0_7_1" tl="intersection_0" linkIndex="8" dir="l" state="o"/>
+    <connection from="road_4_0" to="road_0_1" fromLane="1" toLane="2" via=":intersection_0_7_2" tl="intersection_0" linkIndex="9" dir="l" state="o"/>
+
+    <connection from=":intersection_0_0" to="road_0_1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":intersection_0_0" to="road_0_1" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":intersection_0_0" to="road_0_1" fromLane="2" toLane="2" dir="s" state="M"/>
+    <connection from=":intersection_0_3" to="road_0_4" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":intersection_0_3" to="road_0_4" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":intersection_0_5" to="road_0_3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":intersection_0_5" to="road_0_3" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":intersection_0_7" to="road_0_1" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":intersection_0_7" to="road_0_1" fromLane="1" toLane="1" dir="l" state="M"/>
+    <connection from=":intersection_0_7" to="road_0_1" fromLane="2" toLane="2" dir="l" state="M"/>
+    <connection from=":intersection_0_10" to="road_0_4" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":intersection_0_10" to="road_0_4" fromLane="1" toLane="1" dir="r" state="M"/>
+    <connection from=":intersection_0_12" to="road_0_3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":intersection_0_12" to="road_0_3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":intersection_0_12" to="road_0_3" fromLane="2" toLane="0" dir="s" state="M"/>
+    <connection from=":intersection_0_12" to="road_0_3" fromLane="3" toLane="1" dir="s" state="M"/>
+
+</net>
